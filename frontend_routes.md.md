@@ -20,24 +20,22 @@ This page displays a signup form.
 
 ## `/`
 
-This page displays the ten most recent FauxTweets and their FauxLikes, as well as a navigation bar with login/signup or logout buttons.  Each FauxTweet has an update and delete button _if it belongs to the currently logged in user_.  Logged in users can FauxLike the FauxTweets on this page.
+This page displays all Songs and their Likes, as well as a navigation bar with login/signup or logout buttons.  Each Song has an update and delete button _if it belongs to the currently logged in user_.  Logged in users can Like Songs on this page.
 
 * `GET /`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
+* `POST /songs/:id/likes`
+* `DELETE /songs/:id/likes`
 
-## `/fauxtweets`
+## `/songs`
 
-This page displays a form with which a logged in user can craft a new FauxTweet, as well as a navigation bar with login/signup or logout buttons.
+This page displays a form with which a logged in user can post a new Song, as well as a navigation bar with login/signup or logout buttons.
 
-* `POST /fauxtweets`
+* `POST /songs`
 
-## `/fauxtweets/:id`
+## `/songs/:id`
 
-This page displays individual FauxTweets with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the FauxTweet, this page also displays an update and delete button.  Logged in users can FauxLike the FauxTweet and FauxComments on this page, and can post FauxComments.  The logged in owners of those FauxComments can update or delete them.
+This page displays individual Songs with associated details, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the Song, this page also displays an update and delete button.  Logged in users can Like the Song.  The logged in owners of those Likes can delete them (unlike).
 
-* `GET /fauxtweets/:id`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
-* `POST /fauxtweets/:id/fauxcomments`
-* `DELETE /fauxtweets/:id/fauxcomments`
+* `GET /songs/:id`
+* `POST /songs/:id/likes`
+* `DELETE /songs/:id/likes`
