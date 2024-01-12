@@ -1,2 +1,2 @@
 
-![spotifydb-1](https://github.com/Shununit6/GroupProjectSpotify/assets/29720392/4a60d3fe-b350-4e24-b251-493a5072c44f)
+![spotify_schema](https://github.com/Shununit6/GroupProjectSpotify/assets/29720392/16337d23-50aa-4999-be69-47d86b0cca18)
