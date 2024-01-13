@@ -252,32 +252,22 @@ Returns all the songs.
 Returns all the songs that are created by the Current User.
 * Require Authentication: true
 * `GET /api/songs/current`
+
 ### Get details of a Song from an id
 
 Returns the details of a song specified by its id.
-
 * Require Authentication: false
-  * `GET /api/songs/:songId`
+* `GET /api/songs/:songId`
 
 ### Create a Song
 
 Creates and returns a new song.
-
 * Require Authentication: true
 * `POST /api/songs`
-
-### Add an Image to a Song based on the Song's id
-
-Create and return a new image for a song specified by id.
-
-* Require Authentication: true
-* Require proper authorization: Current User must be the creater for the song
- * `POST /api/songs/:songId/images`
 
 ### Edit a Song
 
 Updates and returns an existing song.
-
 * Require Authentication: true
 * Require proper authorization: Song must be created by the current user
 * `PUT /api/songs/:songId`
@@ -285,10 +275,9 @@ Updates and returns an existing song.
 ### Delete a Song
 
 Deletes an existing song: A logged in user may delete one of their own Songs, removing it from the list of visible Songs without causing a refresh/redirect.
-
 * Require Authentication: true
 * Require proper authorization: Song must be created by the current user
-  * `DELETE /api/songs/:id`
+* `DELETE /api/songs/:id`
 
 ## ALBUMS
 
@@ -303,32 +292,22 @@ Returns all the albums.
 Returns all the albums that are created by the Current User.
 * Require Authentication: true
 * `GET /api/albums/current`
+
 ### Get details of an album from an id
 
 Returns the details of an album specified by its id.
-
 * Require Authentication: false
-  * `GET /api/albums/:albumId`
+* `GET /api/albums/:albumId`
 
 ### Create an album
 
 Creates and returns a new album.
-
 * Require Authentication: true
 * `POST /api/albums`
-
-### Add an Image to an Album based on the Album's id
-
-Create and return a new image for an album specified by id.
-
-* Require Authentication: true
-* Require proper authorization: Current User must be the creater for the album
- * `POST /api/albums/:albumId/images`
 
 ### Edit an Album 
 
 Updates and returns an existing album.
-
 * Require Authentication: true
 * Require proper authorization: Album must be created by the current user
 * `PUT /api/albums/:albumId`
@@ -336,22 +315,21 @@ Updates and returns an existing album.
 ### Delete an album 
 
 Deletes an existing album: A logged in user may delete one of their own Albums, removing it from the list of visible Albums without causing a refresh/redirect.
-
 * Require Authentication: true
 * Require proper authorization: Album must be created by the current user
-  * `DELETE /api/albums/:id`
+* `DELETE /api/albums/:id`
 
 ## LIKES
 ### Get all Likes
+
 Returns all the likes of a song.
 * Require Authentication: false
 * `GET /api/songs/:id/likes`
 
 ### Like or unlike a song
 * A logged in user can like or unlike a song with visible confirmation without causing a refresh/redirect.
-  
-  * `POST /api/songs/:id/likes`
-  * `DELETE /api/songs/:id/likes`
+* `POST /api/songs/:id/likes`
+* `DELETE /api/songs/:id/likes`
 
 ## PLAYLISTS
 
@@ -370,8 +348,7 @@ Returns all the playlists that are created by the Current User.
 ### Add a song to one of the current user’s playlists
 
 Create and return a new song for a playlist specified by id.
-
 * Require Authentication: true
 * Require proper authorization: Current User must be the creater for the playlist
- * `POST /api/playlists/:playlistId/songs`
+* `POST /api/playlists/:playlistId/songs`
 
