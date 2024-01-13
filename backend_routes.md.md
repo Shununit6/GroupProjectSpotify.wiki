@@ -277,7 +277,7 @@ Updates and returns an existing song.
 Deletes an existing song: A logged in user may delete one of their own Songs, removing it from the list of visible Songs without causing a refresh/redirect.
 * Require Authentication: true
 * Require proper authorization: Song must be created by the current user
-* `DELETE /api/songs/:id`
+* `DELETE /api/songs/:songId`
 
 ## ALBUMS
 
