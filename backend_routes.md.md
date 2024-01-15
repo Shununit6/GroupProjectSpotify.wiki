@@ -345,10 +345,31 @@ Returns all the playlists that are created by the Current User.
 * Require Authentication: true
 * `GET /api/playlists/current`
 
+### Get details of a playlist by ID
+
+Returns the playlist by selected playlist ID
+* Require Authentication: false
+* `GET /api/playlists/:playlistId
+ 
 ### Add a song to one of the current user’s playlists
 
 Create and return a new song for a playlist specified by id.
 * Require Authentication: true
-* Require proper authorization: Current User must be the creater for the playlist
-* `POST /api/playlists/:playlistId/songs`
+* Require proper authorization: Current User must be the creator for the playlist
+* `POST /api/playlists/:playlistId/songs/:songId`
+
+### Delete a song from one of the current users playlists
+
+Delete specified song from playlist
+*Require Authentication: true
+*Require Proper Authorization: Current User must be creator of the playlist
+* `DELETE /api/playlists/:playlistId/songs/:songId`
+
+### Delete a playlist
+
+Delete specified Playlist
+*Require Authentication: true
+*Require Proper Authorization: Current User must be creator of the playlist
+* `DELETE /api/playlists/:playlistId/`
+
 
