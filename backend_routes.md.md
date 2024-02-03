@@ -349,7 +349,7 @@ Returns all the playlists that are created by the Current User.
 
 Returns the playlist by selected playlist ID
 * Require Authentication: false
-* `GET /api/playlists/:playlistId
+* `GET /api/playlists/:playlistId`
  
 ### Add a song to one of the current user’s playlists
 
